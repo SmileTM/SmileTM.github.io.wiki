@@ -123,3 +123,9 @@ sudo sysctl -p
 如果结果都有 bbr，则证明你的内核已开启 BBR。
 
 执行 lsmod | grep bbr，看到有 tcp_bbr 模块即说明 BBR 已启动。
+
+
+
+
+ref:
+https://github.com/iMeiji/shadowsocks_install/wiki
